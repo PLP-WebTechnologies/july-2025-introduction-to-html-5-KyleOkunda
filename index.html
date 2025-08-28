@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Accessibility and SEO Demonstration</title>
+    <meta
+      name="description"
+      content="A demonstration of a basic HTML5 webpage structured for accessibility and search engine optimization."
+    />
+    <meta
+      name="keywords"
+      content="HTML5, accessibility, SEO, semantic, web development, web design"
+    />
+    <meta name="author" content="Your Name" />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <h1>Welcome to My Semantic Web Page</h1>
+    </header>
+
+    <main>
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About This Project</h2>
+        <p>
+          This page is a simple example of how to build a web page using HTML5
+          semantic elements to improve accessibility and search engine
+          optimization (SEO). By using tags like <code>&lt;header&gt;</code>,
+          <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>,
+          <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, and
+          <code>&lt;footer&gt;</code>, we create a logical structure that is
+          easily understood by both humans and machines.
+        </p>
+      </section>
+
+      <section id="services" aria-labelledby="services-heading">
+        <h2 id="services-heading">Key Features for Accessibility & SEO</h2>
+        <p>Here are some of the principles applied in this demonstration:</p>
+        <article>
+          <h3>Semantic HTML</h3>
+          <p>
+            Using semantic tags helps screen readers and search engine crawlers
+            understand the purpose of each part of the page. For instance,
+            <code>&lt;nav&gt;</code> clearly indicates a navigation block, while
+            <code>&lt;main&gt;</code> identifies the primary content.
+          </p>
+        </article>
+        <article>
+          <h3>Logical Heading Hierarchy</h3>
+          <p>
+            The use of <code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, and
+            <code>&lt;h3&gt;</code> tags in a proper, descending order provides
+            a clear outline of the page's content, which is crucial for both
+            user readability and SEO.
+          </p>
+        </article>
+        <article>
+          <h3>Accessible Navigation</h3>
+          <p>
+            The <code>&lt;nav&gt;</code> element with an
+            <code>aria-label</code> attribute provides a descriptive name for
+            the navigation area, which is helpful for users of assistive
+            technologies.
+          </p>
+        </article>
+        <article>
+          <h3>Meta Information</h3>
+          <p>
+            Descriptive <code>&lt;title&gt;</code> and
+            <code>&lt;meta&gt;</code> tags in the
+            <code>&lt;head&gt;</code> section help search engines categorize the
+            page accurately, improving its discoverability.
+          </p>
+        </article>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact Information</h2>
+        <address>
+          <p>For more information, you can reach out to:</p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:example@email.com">example@gmail.com</a>
+          </p>
+          <p>
+            <strong>Phone:</strong> <a href="tel:+1234567890">+254 712345678</a>
+          </p>
+        </address>
+      </section>
+    </main>
+
+    <footer>
+      <small>
+        <p>&copy; 2025 Kyle. All rights reserved.</p>
+      </small>
+    </footer>
+  </body>
+</html>
